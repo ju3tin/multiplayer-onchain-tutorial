@@ -18,7 +18,7 @@ contract MicroCarNFT is ERC721, ERC721URIStorage, Ownable {
 
     event CarMinted(address indexed to, uint256 indexed tokenId, uint8 colorId);
 
-    constructor() ERC721("Micro Machines Car", "MMC") Ownable(msg.sender) {}
+    constructor() ERC721("Apex Touring Car", "ATC") Ownable(msg.sender) {}
 
     function mint(address to, uint8 colorId) external returns (uint256) {
         require(colorId < 4, "Invalid color");
